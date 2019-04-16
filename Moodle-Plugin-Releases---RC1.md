@@ -35,7 +35,6 @@
     ```
     _**Where**_:
 
-    1<sup>st</sup> argument - branch name.
-And attach the created Kaltura_Video_Package_moodle36_2019041636.zip to the release notes.
+    1<sup>st</sup> argument - branch name.  And attach the created Kaltura_Video_Package_moodle36_2019041636.zip to the release notes.
 
 - After QA verification - merge each DEV branch to STABLE.
