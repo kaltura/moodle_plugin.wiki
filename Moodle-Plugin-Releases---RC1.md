@@ -28,5 +28,14 @@
 
     4<sup>th</sup> argument - new version number
 
-- Create release notes for each DEV branch and publish the release (releasing for dev only) 
+- Create release notes for each DEV branch and publish the release (releasing for dev only)
+- Run the following command: 
+    ```
+     ./createPackage.sh MOODLE_36_DEV
+    ```
+    _**Where**_:
+
+    1<sup>st</sup> argument - branch name.
+And attach the created Kaltura_Video_Package_moodle36_2019041636.zip to the release notes.
+
 - After QA verification - merge each DEV branch to STABLE.
