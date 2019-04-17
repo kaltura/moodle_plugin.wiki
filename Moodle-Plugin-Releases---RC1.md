@@ -31,11 +31,8 @@
 - Create release notes for each DEV branch and publish the release (releasing for dev only)
 - Run the following command: 
     ```
-     ./createPackage.sh MOODLE_36_DEV
+     ./createPackage.sh 
     ```
-    _**Where**_:
-
-    1<sup>st</sup> argument - branch name.
 
     And attach the created Kaltura_Video_Package_moodle36_2019041636.zip file to the release notes.
 
